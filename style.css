@@ -1,0 +1,63 @@
+@font-face{font-family:Nunito;src:url(nunito-400Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Nunito;src:url(nunito-700Bold.woff) format("woff");font-weight:700;font-display:swap}
+:root{
+  --ink:#192e49;--copy:#354f6d;--link:#005fb9;--sky:#edf7ff;--edge:#d5e3ef;--paper:#fff;
+  font:112.5%/1.55 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--paper);
+}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:49rem;padding:0 clamp(16px,4vw,2.25rem);overflow-wrap:anywhere}
+a{color:var(--link);text-decoration-thickness:.08em;text-underline-offset:.18em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:5px}
+header,nav,header a,footer{display:flex;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between;gap:.25rem .6rem}
+header{padding:1rem 0}
+header a{min-height:44px;color:var(--ink);font-weight:700;text-decoration:none}
+.brand{gap:.23rem;color:var(--link);font-size:1.25rem;letter-spacing:-.04em}
+.brand img{width:1.45em;height:auto;border-radius:24%}
+nav{gap:clamp(.6rem,3vw,1.6rem);font-size:.94rem}
+nav [aria-current]{color:var(--link);box-shadow:inset 0 -3px var(--link)}
+nav a:hover,summary:hover{color:var(--link)}
+.banner{
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  padding:clamp(1rem,4vw,2rem);min-height:clamp(8rem,25vw,12.5rem);
+  border-radius:1.25rem;color:#fff;background-color:#006dc8;
+  background-image:linear-gradient(90deg,#00468ed6,transparent 67%),url(sky.webp);
+  background-position:75% center;background-size:cover;
+}
+h1,h2,p{margin:0}
+h1{max-width:54%;font-size:clamp(1.85rem,6vw,3rem);line-height:1.03;letter-spacing:-.04em}
+.banner p{font-size:.9rem;line-height:1.3;color:white;font-weight:700;margin:.6rem 0 0;max-width:52%}
+article,footer{max-width:37rem;margin-inline:auto}
+article{margin-top:1.7rem}
+p{color:var(--copy);margin-block:.6rem 1rem}
+h2,summary{font-size:1.16rem;font-weight:700;line-height:1.3;letter-spacing:-.018em}
+h2{margin-top:1.6rem}
+details{border-bottom:1px solid var(--edge)}
+summary{list-style:none;cursor:pointer;display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:1.1rem 0;min-height:52px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";border-right:3px solid currentColor;border-bottom:3px solid currentColor;width:.46rem;height:.46rem;transform:rotate(45deg);color:var(--link);margin-right:.42rem;flex:none}
+details[open] summary::after{transform:rotate(225deg)}
+details[open] summary{color:var(--link)}
+details p{margin-top:0;padding-right:1rem}
+.contact{display:flex;align-items:center;gap:.75rem}
+.contact img{width:2rem;height:2rem}
+.mail{display:inline-block;min-height:44px;font-weight:bold}
+footer{border-top:1px solid var(--edge);margin-block:2rem 1.5rem;padding-top:.8rem;font-size:.92rem;color:var(--copy)}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.preview{padding:.8rem 1rem;background:var(--sky);border-radius:.7rem;font-size:.9rem}
+@media(max-width:34rem){
+  h1{font-size:clamp(1.6rem,7.8vw,2.3rem)}
+  .banner{min-height:7.5rem;background-position:65% center;border-radius:1rem}
+  .banner p{font-size:.78rem}
+  .brand{font-size:1.09rem}
+  nav{font-size:.88rem}header{padding:.45rem 0}
+  article{margin-top:1rem}
+  h2,summary{font-size:1.06rem}
+  details p{padding-right:0}
+}
+@media print{
+  header,footer,.preview{display:none}
+  .banner,.banner p{padding:0;color:black;background:none;min-height:0}
+  details,details p,details::details-content{display:block;content-visibility:visible}
+  summary::after{display:none}
+}

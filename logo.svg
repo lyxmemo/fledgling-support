@@ -1,0 +1,55 @@
+<svg viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<title>Fledgling</title>
+<defs>
+  <linearGradient id="yellow" x1="0.54" y1="0" x2="0.38" y2="1">
+    <stop stop-color="#fff875"/><stop offset=".42" stop-color="#ffdc32"/><stop offset="1" stop-color="#ff9d0b"/>
+  </linearGradient>
+  <linearGradient id="cheek" x1=".55" y1=".24" x2=".3" y2="1">
+    <stop stop-color="#fffefa"/><stop offset=".78" stop-color="#fff4d1"/><stop offset="1" stop-color="#ffda85"/>
+  </linearGradient>
+  <linearGradient id="bill" x2=".48" y2="1">
+    <stop stop-color="#ffca46"/><stop offset=".55" stop-color="#ff9022"/><stop offset="1" stop-color="#fb5b13"/>
+  </linearGradient>
+  <linearGradient id="band" x1=".3" y1="0" x2=".7" y2="1">
+    <stop stop-color="#254c7f"/><stop offset=".55" stop-color="#112c57"/><stop offset="1" stop-color="#071835"/>
+  </linearGradient>
+  <linearGradient id="cup" x1=".22" y1=".11" x2=".78" y2=".89">
+    <stop stop-color="#6ef6ff"/><stop offset=".52" stop-color="#14c6ee"/><stop offset="1" stop-color="#0981da"/>
+  </linearGradient>
+</defs>
+<!-- Crest, swept back like the tips of the wings. -->
+<path fill="url(#yellow)" d="M129 46C108 24 79 18 58 22c-6 1-6 6-2 10 9 10 20 18 34 24-8-2-15-1-22 2l20 19z"/>
+<path fill="#ffb515" d="M60 36c13 7 27 8 44 9L84 59c-9-7-18-14-24-23z"/>
+<path fill="url(#band)" d="M34 127c-6-39 13-78 48-93 30-13 68-9 91 16l-18 21-92 69z"/>
+<path stroke="#4a6c97" stroke-width="4" stroke-linecap="round" d="M40 101C42 55 84 23 128 33"/>
+<!-- Rounded head and tapering neck. -->
+<path fill="url(#yellow)" d="M64 130c0-55 31-94 76-94 43 0 77 31 80 78 2 42-8 70-31 89-24 20-51 26-82 23-25-2-47-11-63-25-3-3-2-6 2-7l18-6C47 176 64 151 64 130Z"/>
+<path fill="#fffcad" d="M130 50c21-7 46 0 60 14-26-12-41-11-61-6-7 2-8-5 1-8Z"/>
+<path fill="url(#cheek)" d="M94 186c22-8 28-20 34-44 12-47 43-65 65-53 17 10 14 32 27 31 3 37-9 67-31 85-26 21-69 30-102 18-9-3-17-7-24-13 18-1 31-5 41-13l-12-3c-5-2-4-6 2-8Z"/>
+<!-- Eye and beak -->
+<ellipse cx="170" cy="125" rx="17.8" ry="23" transform="rotate(10 170 125)" fill="#0a1b39"/>
+<ellipse cx="175" cy="116" rx="6" ry="7" fill="white"/>
+<circle cx="164" cy="136" r="3" fill="#6096c9"/>
+<path fill="#ffb734" d="M127 159c3-5 13-8 23-7 9 1 9 8 3 11-7 3-15 5-23 4-5-1-6-4-3-8Z"/>
+<path fill="#c44a14" d="M193 154c5 13 15 20 25 18 8-1 14-8 18-20l-22-8z"/>
+<path fill="#ff9e28" d="M202 164c8 3 17-1 25-5l6 1c-4 8-11 13-20 12-4 0-8-3-11-8Z"/>
+<path fill="url(#bill)" d="M190 154c2-14 11-26 21-28 9-2 26 6 33 21 2 5 0 7-4 7-22-1-33 11-50 0Z"/>
+<path fill="#ffda71" d="M207 134c6-5 16-1 20 3-6-1-12 0-17 2-4 1-6-3-3-5Z"/>
+<!-- Low-profile aviation headset. -->
+<path fill="url(#band)" d="M59 121c2-47 29-85 70-88 12-1 25 1 33 6-39-4-73 31-76 85z"/>
+<path d="M70 105c6-34 24-57 54-66" stroke="#577ba3" stroke-width="4.5" stroke-linecap="round"/>
+<g transform="rotate(-13 73 145)">
+  <rect x="45" y="99" width="72" height="94" rx="35" fill="#081b37"/>
+  <rect x="27" y="104" width="72" height="85" rx="34" fill="url(#band)"/>
+  <rect x="24" y="108" width="66" height="75" rx="31" fill="url(#cup)"/>
+  <rect x="33" y="117" width="48" height="57" rx="23" fill="url(#band)"/>
+  <path stroke="#97ffff" d="M30 135c3-15 16-24 32-22" stroke-width="4" stroke-linecap="round"/>
+  <path fill="#4c7299" d="M40 149c-2-14 6-26 19-26-8 4-14 12-15 26 0 3-3 3-4 0Z"/>
+</g>
+<path d="M79 173c16 31 62 43 105 24" stroke="#091a36" stroke-width="10" stroke-linecap="round"/>
+<path d="M95 189c18 13 39 15 63 12" stroke="#486b94" stroke-width="2.7" stroke-linecap="round"/>
+<g transform="rotate(-24 181 193)">
+  <rect x="160" y="180" width="43" height="26" rx="13" fill="url(#band)"/>
+  <path d="M169 188q3-3 9-3h11" stroke="#577da2" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+</svg>
