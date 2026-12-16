@@ -1,55 +1,84 @@
-<svg viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
-<title>Fledgling</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+<title>Fledgling in a banking trainer</title>
 <defs>
-  <linearGradient id="yellow" x1="0.54" y1="0" x2="0.38" y2="1">
-    <stop stop-color="#fff875"/><stop offset=".42" stop-color="#ffdc32"/><stop offset="1" stop-color="#ff9d0b"/>
-  </linearGradient>
-  <linearGradient id="cheek" x1=".55" y1=".24" x2=".3" y2="1">
-    <stop stop-color="#fffefa"/><stop offset=".78" stop-color="#fff4d1"/><stop offset="1" stop-color="#ffda85"/>
-  </linearGradient>
-  <linearGradient id="bill" x2=".48" y2="1">
-    <stop stop-color="#ffca46"/><stop offset=".55" stop-color="#ff9022"/><stop offset="1" stop-color="#fb5b13"/>
-  </linearGradient>
-  <linearGradient id="band" x1=".3" y1="0" x2=".7" y2="1">
-    <stop stop-color="#254c7f"/><stop offset=".55" stop-color="#112c57"/><stop offset="1" stop-color="#071835"/>
-  </linearGradient>
-  <linearGradient id="cup" x1=".22" y1=".11" x2=".78" y2=".89">
-    <stop stop-color="#6ef6ff"/><stop offset=".52" stop-color="#14c6ee"/><stop offset="1" stop-color="#0981da"/>
-  </linearGradient>
+<radialGradient id="gold" cx=".36" cy=".17" r=".83"><stop offset="0.00" stop-color="#fff984"/><stop offset="0.50" stop-color="#ffdb24"/><stop offset="1.00" stop-color="#ffa312"/></radialGradient>
+<linearGradient id="pearl" x1=".35" y1="0" x2=".55" y2="1"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.50" stop-color="#f8fcff"/><stop offset="1.00" stop-color="#a3d9fc"/></linearGradient>
+<linearGradient id="coral" x1=".35" y1="0" x2=".55" y2="1"><stop offset="0.00" stop-color="#ff7951"/><stop offset="0.50" stop-color="#ff422c"/><stop offset="1.00" stop-color="#cb1b37"/></linearGradient>
+<linearGradient id="navy" x1=".35" y1="0" x2=".55" y2="1"><stop offset="0.00" stop-color="#355688"/><stop offset="0.50" stop-color="#14294e"/><stop offset="1.00" stop-color="#081733"/></linearGradient>
+<linearGradient id="face" x1=".35" y1="0" x2=".55" y2="1"><stop offset="0.00" stop-color="#fffde8"/><stop offset="0.50" stop-color="#fff3be"/><stop offset="1.00" stop-color="#ffcc58"/></linearGradient>
+<linearGradient id="metal" x1=".35" y1="0" x2=".55" y2="1"><stop offset="0.00" stop-color="#cafbff"/><stop offset="0.50" stop-color="#56b8f5"/><stop offset="1.00" stop-color="#2f73c9"/></linearGradient>
+<linearGradient id="bill" x1=".35" y1="0" x2=".55" y2="1"><stop offset="0.00" stop-color="#ffbf40"/><stop offset="0.50" stop-color="#ff8622"/><stop offset="1.00" stop-color="#f95d0d"/></linearGradient>
 </defs>
-<!-- Crest, swept back like the tips of the wings. -->
-<path fill="url(#yellow)" d="M129 46C108 24 79 18 58 22c-6 1-6 6-2 10 9 10 20 18 34 24-8-2-15-1-22 2l20 19z"/>
-<path fill="#ffb515" d="M60 36c13 7 27 8 44 9L84 59c-9-7-18-14-24-23z"/>
-<path fill="url(#band)" d="M34 127c-6-39 13-78 48-93 30-13 68-9 91 16l-18 21-92 69z"/>
-<path stroke="#4a6c97" stroke-width="4" stroke-linecap="round" d="M40 101C42 55 84 23 128 33"/>
-<!-- Rounded head and tapering neck. -->
-<path fill="url(#yellow)" d="M64 130c0-55 31-94 76-94 43 0 77 31 80 78 2 42-8 70-31 89-24 20-51 26-82 23-25-2-47-11-63-25-3-3-2-6 2-7l18-6C47 176 64 151 64 130Z"/>
-<path fill="#fffcad" d="M130 50c21-7 46 0 60 14-26-12-41-11-61-6-7 2-8-5 1-8Z"/>
-<path fill="url(#cheek)" d="M94 186c22-8 28-20 34-44 12-47 43-65 65-53 17 10 14 32 27 31 3 37-9 67-31 85-26 21-69 30-102 18-9-3-17-7-24-13 18-1 31-5 41-13l-12-3c-5-2-4-6 2-8Z"/>
-<!-- Eye and beak -->
-<ellipse cx="170" cy="125" rx="17.8" ry="23" transform="rotate(10 170 125)" fill="#0a1b39"/>
-<ellipse cx="175" cy="116" rx="6" ry="7" fill="white"/>
-<circle cx="164" cy="136" r="3" fill="#6096c9"/>
-<path fill="#ffb734" d="M127 159c3-5 13-8 23-7 9 1 9 8 3 11-7 3-15 5-23 4-5-1-6-4-3-8Z"/>
-<path fill="#c44a14" d="M193 154c5 13 15 20 25 18 8-1 14-8 18-20l-22-8z"/>
-<path fill="#ff9e28" d="M202 164c8 3 17-1 25-5l6 1c-4 8-11 13-20 12-4 0-8-3-11-8Z"/>
-<path fill="url(#bill)" d="M190 154c2-14 11-26 21-28 9-2 26 6 33 21 2 5 0 7-4 7-22-1-33 11-50 0Z"/>
-<path fill="#ffda71" d="M207 134c6-5 16-1 20 3-6-1-12 0-17 2-4 1-6-3-3-5Z"/>
-<!-- Low-profile aviation headset. -->
-<path fill="url(#band)" d="M59 121c2-47 29-85 70-88 12-1 25 1 33 6-39-4-73 31-76 85z"/>
-<path d="M70 105c6-34 24-57 54-66" stroke="#577ba3" stroke-width="4.5" stroke-linecap="round"/>
-<g transform="rotate(-13 73 145)">
-  <rect x="45" y="99" width="72" height="94" rx="35" fill="#081b37"/>
-  <rect x="27" y="104" width="72" height="85" rx="34" fill="url(#band)"/>
-  <rect x="24" y="108" width="66" height="75" rx="31" fill="url(#cup)"/>
-  <rect x="33" y="117" width="48" height="57" rx="23" fill="url(#band)"/>
-  <path stroke="#97ffff" d="M30 135c3-15 16-24 32-22" stroke-width="4" stroke-linecap="round"/>
-  <path fill="#4c7299" d="M40 149c-2-14 6-26 19-26-8 4-14 12-15 26 0 3-3 3-4 0Z"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-13 128 128)"><!-- Gold crest and flight headset -->
+<path d="M78 104C61 19 191 12 180 107" stroke="#081b3b" stroke-width="17"/>
+<path d="M80 88C80 26 164 24 175 83" stroke="#668ab0" stroke-width="5"/>
+<path d="M112 60Q95 55 93 43Q95 38 114 43Q98 23 103 19C109 13 135 30 141 47Z" fill="url(#gold)"/>
+<path d="M70 102Q71 48 119 44C160 39 185 65 187 101C193 148 158 164 129 166C94 168 63 144 70 102Z" fill="url(#gold)"/>
+<path d="M112 53Q138 44 154 57" stroke="#fffc9f" stroke-width="5"/>
+<path d="M77 110C77 81 104 67 128 88C149 66 179 79 180 111Q183 157 128 164Q75 160 77 110Z" fill="url(#face)"/>
+<ellipse cx="88" cy="117" rx="9" ry="5" fill="#ff9952"/>
+<rect x="56" y="85" width="25" height="46" rx="12" fill="url(#navy)"/>
+<rect x="52" y="90" width="14" height="35" rx="7" fill="url(#metal)"/>
+<path d="M56 103V99Q56 94 60 94" stroke="#dcffff" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)">
+<ellipse cx="88" cy="117" rx="9" ry="5" fill="#ff9952"/>
+<rect x="56" y="85" width="25" height="46" rx="12" fill="url(#navy)"/>
+<rect x="52" y="90" width="14" height="35" rx="7" fill="url(#metal)"/>
+<path d="M56 103V99Q56 94 60 94" stroke="#dcffff" stroke-width="3"/>
 </g>
-<path d="M79 173c16 31 62 43 105 24" stroke="#091a36" stroke-width="10" stroke-linecap="round"/>
-<path d="M95 189c18 13 39 15 63 12" stroke="#486b94" stroke-width="2.7" stroke-linecap="round"/>
-<g transform="rotate(-24 181 193)">
-  <rect x="160" y="180" width="43" height="26" rx="13" fill="url(#band)"/>
-  <path d="M169 188q3-3 9-3h11" stroke="#577da2" stroke-width="3.5" stroke-linecap="round"/>
+<g transform="translate(104 101) scale(1)">
+<ellipse rx="12" ry="17" fill="#08182f"/>
+<ellipse cy="9" rx="7" ry="5" fill="#21416b"/>
+<circle cx="-3" cy="-6" r="4.7" fill="#fff"/>
+<circle cx="4" cy="7" r="2" fill="#8bdfff"/>
+</g><g transform="translate(152 101) scale(1)">
+<ellipse rx="12" ry="17" fill="#08182f"/>
+<ellipse cy="9" rx="7" ry="5" fill="#21416b"/>
+<circle cx="-3" cy="-6" r="4.7" fill="#fff"/>
+<circle cx="4" cy="7" r="2" fill="#8bdfff"/>
+</g><g transform="translate(128 117) scale(0.88)">
+<path d="M-19 1Q-16 23 0 23Q16 23 20 1" fill="#de4a15"/>
+<path d="M-18 0Q-12 18 1 18Q14 18 19 0" fill="#752126"/>
+<path d="M-10 14Q-3 5 11 14Q1 22-10 14Z" fill="#ff7d6a"/>
+<path d="M-21 2C-20-6-8-13 0-13S20-6 21 2C20 8 8 5 0 7C-9 5-22 8-21 2Z" fill="url(#bill)"/>
+<path d="M-12-4Q-7-9 1-8" stroke="#ffdf75" stroke-width="3"/>
+</g><!-- Cockpit rim, low wings, cowling and spinning propeller -->
+<path d="M67 148Q128 117 189 148L153 201H103Z" fill="url(#navy)"/>
+<path d="M105 164L24 146C14 144 8 151 12 160Q15 167 27 171L101 193Z" fill="#5ba1da"/>
+<path d="M104 153L26 142Q9 140 10 154Q11 159 20 161L99 183Z" fill="url(#pearl)"/>
+<path d="M34 143L28 163L18 161Q10 159 10 154Q10 140 26 142Z" fill="url(#coral)"/>
+<path d="M43 145L37 166L46 168L53 147Z" fill="url(#coral)"/>
+<path d="M16 149Q19 145 28 146L85 154" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)">
+<path d="M105 164L24 146C14 144 8 151 12 160Q15 167 27 171L101 193Z" fill="#5ba1da"/>
+<path d="M104 153L26 142Q9 140 10 154Q11 159 20 161L99 183Z" fill="url(#pearl)"/>
+<path d="M34 143L28 163L18 161Q10 159 10 154Q10 140 26 142Z" fill="url(#coral)"/>
+<path d="M43 145L37 166L46 168L53 147Z" fill="url(#coral)"/>
+<path d="M16 149Q19 145 28 146L85 154" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
+</g>
+
+<path d="M78 154Q128 120 178 154Q169 218 128 223Q87 218 78 154Z" fill="#ac1c36"/>
+<path d="M78 154Q128 118 178 154Q170 209 128 213Q85 210 78 154Z" fill="url(#coral)"/>
+<path d="M85 152Q121 133 158 146" stroke="#ffb985" stroke-width="4"/>
+<path d="M81 166L128 182L175 166L172 178L128 193L85 178Z" fill="url(#pearl)"/>
+<path d="M88 165Q88 160 92 160H103Q107 160 107 165Q107 170 102 170H93Q88 170 88 165Z" fill="#4c1730"/>
+<g transform="translate(256 0) scale(-1 1)">
+<path d="M88 165Q88 160 92 160H103Q107 160 107 165Q107 170 102 170H93Q88 170 88 165Z" fill="#4c1730"/>
+</g>
+<g transform="translate(128 184) rotate(32)">
+<path d="M-6 1C-16-37-9-64 0-64C8-64 10-31 4 0Z" fill="url(#navy)"/>
+<path d="M-10-49Q-7-65 0-64Q5-63 6-49Z" fill="#ffce28"/>
+<path d="M-5-42Q-9-31-5-16" stroke="#6485a9" stroke-width="2.6"/>
+<path d="M6-1C16 37 9 64 0 64C-8 64-10 31-4 0Z" fill="url(#navy)"/>
+<path d="M10 49Q7 65 0 64Q-5 63-6 49Z" fill="#ffc123"/>
+<path d="M1 18Q-3 36 0 43" stroke="#516993" stroke-width="2.7"/>
+<path d="M-28 50A57 57 0 0 1-57 0M57 4A57 57 0 0 1 25 51" stroke="white" stroke-width="4.5" stroke-opacity=".94"/>
+<path d="M-60 26Q-55 41-42 50M63 21Q60 34 49 45" stroke="white" stroke-opacity=".63" stroke-width="2.4"/>
+<circle r="18.5" fill="#06152e"/>
+<circle r="15" fill="url(#metal)"/>
+<circle r="11" cy="-2" fill="url(#pearl)"/>
+<path d="M-7-6Q-5-10 0-10" stroke="white" stroke-width="3"/>
+</g></g>
 </g>
 </svg>
